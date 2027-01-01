@@ -29,7 +29,7 @@
 I'm an **AI engineer and full-stack developer** who builds AI products that actually run — from messy data to deployed apps, with the rules that matter enforced in code, not just in the prompt.
 
 - 🔭 Currently building **Twiggy Genie** — an AI food-ordering agent where diet, allergies, budget and consent are enforced by code, served over a web app, REST and an **MCP server**, with an eval suite and an attack lab.
-- 🧩 Contributing to **FOSSASIA** open source — fixes in **visdom** (10.4k★) and **eventyay**, found by running the projects myself.
+- 🧩 Contributing to **FOSSASIA** open source — **1 PR merged** into **visdom** (10.4k★), 1 more in review, and 6 bugs reported across visdom and eventyay, all found by running the projects myself.
 - 🛠️ I like the unglamorous parts: reproducing bugs, reading error paths, writing evals and tests that catch the model being wrong.
 - 🎓 B.Tech Computer Science & Design at **RGIPT** ('28) · Java for DSA, Python for AI.
 - 💼 Open to **internships** — remote / global welcome.
@@ -49,13 +49,21 @@ I'm an **AI engineer and full-stack developer** who builds AI products that actu
 
 ## Open Source — Contributions
 
+<div align="center">
+
+<img src="https://img.shields.io/github/issues-search?query=author%3Ashanvii18%20is%3Apr%20is%3Amerged%20-user%3Ashanvii18&label=PRS%20MERGED&style=for-the-badge&color=2DD4BF&labelColor=0B1220&logo=git&logoColor=white" alt="PRs merged" />
+<img src="https://img.shields.io/github/issues-search?query=author%3Ashanvii18%20is%3Apr%20is%3Aopen%20-user%3Ashanvii18&label=PRS%20IN%20REVIEW&style=for-the-badge&color=38BDF8&labelColor=0B1220&logo=github&logoColor=white" alt="PRs in review" />
+<img src="https://img.shields.io/github/issues-search?query=author%3Ashanvii18%20is%3Aissue%20-user%3Ashanvii18&label=ISSUES%20RAISED&style=for-the-badge&color=0EA5E9&labelColor=0B1220&logo=target&logoColor=white" alt="Issues raised" />
+
+</div>
+
 | Organization | Project | PRs | Merged | Open | Issues raised |
 |:---|:---|---:|---:|---:|---:|
-| [fossasia](https://github.com/fossasia) | [visdom](https://github.com/fossasia/visdom) 10.4k★ | **2** | 1 | 1 | 2 |
+| [fossasia](https://github.com/fossasia) | [visdom](https://github.com/fossasia/visdom) 10.4k★ | **2** | 1 | 1 | 3 |
 | [fossasia](https://github.com/fossasia) | [eventyay](https://github.com/fossasia/eventyay) | **1** | 0 | 0 | 3 |
-| **1 organization** | **2 projects** | **3** | **1** | **1** | **5** |
+| **1 organization** | **2 projects** | **3** | **1** | **1** | **6** |
 
-**How to read this.** Counts come from GitHub search (PRs and issues I authored in other people's repos), updated **2027-01-01**. An empty or zero cell means none.
+**How to read this.** The badges above update live from GitHub search; the table counts come from the same search (PRs and issues I authored in other people's repos), updated **2027-01-01**. An empty or zero cell means none.
 
 <details>
 <summary><b>Pull requests & issues</b></summary>
@@ -63,6 +71,7 @@ I'm an **AI engineer and full-stack developer** who builds AI products that actu
 
 - ✅ **visdom** — [#2655](https://github.com/fossasia/visdom/pull/2655) *(merged)*: the server now ignores a `null` sid on `POST /env/<id>`, so the dashboard no longer crashes to a 500 page on a fresh install. Fixes my issue [#2654](https://github.com/fossasia/visdom/issues/2654).
 - 🔄 **visdom** — [#2688](https://github.com/fossasia/visdom/pull/2688) *(open)*: one failed request no longer throws the whole dashboard onto `/error/500`; it stays open and shows an error toast. Fixes my issue [#2685](https://github.com/fossasia/visdom/issues/2685).
+- 🐞 **visdom** — reported [#2713](https://github.com/fossasia/visdom/issues/2713) (refreshing after forking an environment reopens the old one).
 - **eventyay** — [#8759](https://github.com/fossasia/eventyay/pull/8759): translated the gift-card code-length help text in organizer settings (issue [#8758](https://github.com/fossasia/eventyay/issues/8758)).
 - 🐞 **eventyay** — reported [#9136](https://github.com/fossasia/eventyay/issues/9136) (create-event form hides why it was rejected) and [#8760](https://github.com/fossasia/eventyay/issues/8760) (country names always shown in English).
 
