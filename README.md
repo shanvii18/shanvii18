@@ -38,12 +38,7 @@ I'm an **AI engineer and full-stack developer** who builds AI products that actu
 
 <div align="center">
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shanvii18&theme=tokyonight" alt="GitHub stats for Shanvi Verma" />
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shanvii18&theme=tokyonight" alt="Most-committed languages" />
-
-<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shanvii18&theme=tokyonight" alt="Contribution details" />
-
-<img src="https://streak-stats.demolab.com?user=shanvii18&hide_border=true&background=0B1220&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub streak" />
+<img src="https://raw.githubusercontent.com/shanvii18/shanvii18/main/assets/analytics.svg" width="100%" alt="GitHub stats for Shanvi Verma" />
 
 </div>
 
