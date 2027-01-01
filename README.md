@@ -1,72 +1,125 @@
-<h1 align="center">Hi, I'm Shanvi Verma 👋</h1>
-<p align="center"><b>B.Tech CSE '28 · AI Engineer · Full-Stack Developer</b><br>
-I build AI products that actually run in production — from messy data to deployed apps.</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://shanvi-verma.netlify.app"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Portfolio"></a>
-</p>
+<img src="assets/logo.svg" width="112" alt="Shanvi Verma logo" />
 
----
+<br/>
 
-### 🚀 About me
-- 🔨 Building **AI + full-stack systems**: LLM extraction pipelines, media processing, placement intelligence
-- 🌱 Learning **distributed systems, MLOps and system design**
-- 💼 Open to **internships** (remote/global welcome) — 2028 batch
-- ⚡ I care about shipping: every featured project has a live demo or runnable setup
+<h1 align="center">Hi, I'm Shanvi Verma! 👋</h1>
+<h3 align="center">AI Engineer · Full-Stack Developer · Open-Source Contributor</h3>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+AI+agents+with+guardrails+you+can+test;Open-source+contributor+%40+FOSSASIA;FastAPI+%C2%B7+Next.js+%C2%B7+Docker+%C2%B7+Kubernetes;B.Tech+CSD+%2728+%40+RGIPT+%C2%B7+open+to+internships" alt="Typing SVG" />
 
-### 🛠️ Tech stack
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<br/>
 
-**Frontend**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Profile Views](https://komarev.com/ghpvc/?username=shanvii18&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/shanvii18?style=for-the-badge&color=38BDF8&label=FOLLOWERS&labelColor=0B1220)
+![Stars](https://img.shields.io/github/stars/shanvii18?style=for-the-badge&color=2DD4BF&label=STARS&labelColor=0B1220)
 
-**Backend & Data**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+<br/>
 
-**AI / ML**  
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=netlify&logoColor=white)](https://shanvi-verma.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shanvi-verma-261305322/)
 
-**DevOps & Cloud**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
+</div>
 
 ---
 
-### ⭐ Featured projects
-| Project | What it does | Stack | Link |
-|---|---|---|---|
-| **[NexoraAI](https://github.com/shanvii18/NexoraAI)** | Turns messy supplier catalogues into clean, validated, commerce-ready product data with AI | React · FastAPI · MongoDB · Gemini | [Live](https://nexora-ai-opal-tau.vercel.app) |
-| **[MultimediaToolKit](https://github.com/shanvii18/MultimediaToolKit)** | Convert anything to anything — 20 conversions across text, image, audio, video | Next.js · FastAPI · PostgreSQL · Docker · K8s | [Live](https://multimedia-tool-kit.vercel.app) |
-| **[HireIQ](https://github.com/shanvii18/HireIQ)** | Scores real placement readiness: resume vs JD, skill gaps, interview questions | FastAPI · TF-IDF · Groq LLM | [Code](https://github.com/shanvii18/HireIQ) |
-| **[FoodGuard AI](https://github.com/shanvii18/foodguard-ai)** | Detects food adulteration and rates severity for lab analysts | scikit-learn · Streamlit | [Code](https://github.com/shanvii18/foodguard-ai) |
+## About
+
+I'm an **AI engineer and full-stack developer** who builds AI products that actually run — from messy data to deployed apps, with the rules that matter enforced in code, not just in the prompt.
+
+- 🔭 Currently building **Twiggy Genie** — an AI food-ordering agent where diet, allergies, budget and consent are enforced by code, served over a web app, REST and an **MCP server**, with an eval suite and an attack lab.
+- 🧩 Contributing to **FOSSASIA** open source — fixes in **visdom** (10.4k★) and **eventyay**, found by running the projects myself.
+- 🛠️ I like the unglamorous parts: reproducing bugs, reading error paths, writing evals and tests that catch the model being wrong.
+- 🎓 B.Tech Computer Science & Design at **RGIPT** ('28) · Java for DSA, Python for AI.
+- 💼 Open to **internships** — remote / global welcome.
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=shanvii18&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0B1220&title_color=38BDF8&icon_color=2DD4BF&text_color=C9D1D9&ring_color=38BDF8" alt="GitHub stats for Shanvi Verma" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanvii18&layout=compact&hide_border=true&langs_count=8&bg_color=0B1220&title_color=38BDF8&text_color=C9D1D9" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=shanvii18&hide_border=true&background=0B1220&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub streak" />
+
+</div>
+
+## Open Source — Contributions
+
+| Organization | Project | PRs | Merged | Open | Issues raised |
+|:---|:---|---:|---:|---:|---:|
+| [fossasia](https://github.com/fossasia) | [visdom](https://github.com/fossasia/visdom) 10.4k★ | **2** | 1 | 1 | 2 |
+| [fossasia](https://github.com/fossasia) | [eventyay](https://github.com/fossasia/eventyay) | **1** | 0 | 0 | 3 |
+| **1 organization** | **2 projects** | **3** | **1** | **1** | **5** |
+
+**How to read this.** Counts come from GitHub search (PRs and issues I authored in other people's repos), updated **2027-01-01**. An empty or zero cell means none.
+
+<details>
+<summary><b>Pull requests & issues</b></summary>
+<br/>
+
+- ✅ **visdom** — [#2655](https://github.com/fossasia/visdom/pull/2655) *(merged)*: the server now ignores a `null` sid on `POST /env/<id>`, so the dashboard no longer crashes to a 500 page on a fresh install. Fixes my issue [#2654](https://github.com/fossasia/visdom/issues/2654).
+- 🔄 **visdom** — [#2688](https://github.com/fossasia/visdom/pull/2688) *(open)*: one failed request no longer throws the whole dashboard onto `/error/500`; it stays open and shows an error toast. Fixes my issue [#2685](https://github.com/fossasia/visdom/issues/2685).
+- **eventyay** — [#8759](https://github.com/fossasia/eventyay/pull/8759): translated the gift-card code-length help text in organizer settings (issue [#8758](https://github.com/fossasia/eventyay/issues/8758)).
+- 🐞 **eventyay** — reported [#9136](https://github.com/fossasia/eventyay/issues/9136) (create-event form hides why it was rejected) and [#8760](https://github.com/fossasia/eventyay/issues/8760) (country names always shown in English).
+
+</details>
+
+## Featured Projects
+
+| Project | What it does | Stack | Links |
+|:---|:---|:---|:---|
+| **[Twiggy Genie](https://github.com/shanvii18/twiggy-genie)** | AI food-ordering agent: say what you want to eat, it shows what it checked and orders only after your yes. Diet, allergy and consent rules enforced by code; 51-case eval suite with 0 safety violations; MCP server with 8 tools. | FastAPI · MCP · Postgres · Gemini | [Live](https://twiggy-genie-rtmg.onrender.com) |
+| **[NexoraAI](https://github.com/shanvii18/NexoraAI)** | Turns messy supplier CSV/XLSX catalogues into clean, validated, commerce-ready product data with AI. | React · TypeScript · FastAPI · MongoDB · Gemini | [Live](https://nexora-ai-opal-tau.vercel.app) |
+| **[MultimediaToolKit](https://github.com/shanvii18/MultimediaToolKit)** | Convert anything to anything — 20 media conversions with a job queue, JWT auth, Docker and Kubernetes. | Next.js · FastAPI · PostgreSQL · Docker · K8s | [Live](https://multimedia-tool-kit.vercel.app) |
+| **[HireIQ](https://github.com/shanvii18/HireIQ)** | Placement-readiness engine: ATS score, resume vs JD match, skill gaps and interview questions. | FastAPI · TF-IDF · Groq LLM | [Code](https://github.com/shanvii18/HireIQ) |
+| **[GridGuard](https://github.com/shanvii18/gridguard)** | Smart geyser scheduler that keeps a building under its transformer's safe limit — AWS Winter Hacks. | AWS IoT · Lambda · DynamoDB · React | [Live](https://gridguard.amplify.app) |
+
+## Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=java,py,ts,js,html,css" alt="Languages: Java, Python, TypeScript, JavaScript, HTML, CSS" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" alt="Frontend: React, Next.js, Tailwind CSS, Vite" />
+
+**Backend & Data**
+
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,mongodb,redis,sqlite" alt="Backend and data: FastAPI, PostgreSQL, MongoDB, Redis, SQLite" />
+
+**Cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,aws,githubactions,vercel,netlify,git,github" alt="Cloud and DevOps: Docker, Kubernetes, Terraform, AWS, GitHub Actions, Vercel, Netlify, Git, GitHub" />
+
+**AI / ML**
+
+<img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" />
+<br/>
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-0B1220?style=for-the-badge&logo=anthropic&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)
+![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+</div>
+
+## Contribution Graph
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shanvii18/shanvii18/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shanvii18/shanvii18/output/snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/shanvii18/shanvii18/output/snake.svg" />
+</picture>
+</div>
 
 ---
 
-### 📊 GitHub stats
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shanvii18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanvii18&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=shanvii18&theme=tokyonight&hide_border=true" alt="GitHub streak">
-</p>
+<div align="center">
+<i>Building AI that can be tested, trusted, and shipped.</i>
+</div>
