@@ -38,8 +38,10 @@ I'm an **AI engineer and full-stack developer** who builds AI products that actu
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=shanvii18&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0B1220&title_color=38BDF8&icon_color=2DD4BF&text_color=C9D1D9&ring_color=38BDF8" alt="GitHub stats for Shanvi Verma" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanvii18&layout=compact&hide_border=true&langs_count=8&bg_color=0B1220&title_color=38BDF8&text_color=C9D1D9" alt="Top languages" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shanvii18&theme=tokyonight" alt="GitHub stats for Shanvi Verma" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shanvii18&theme=tokyonight" alt="Most-committed languages" />
+
+<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shanvii18&theme=tokyonight" alt="Contribution details" />
 
 <img src="https://streak-stats.demolab.com?user=shanvii18&hide_border=true&background=0B1220&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub streak" />
 
